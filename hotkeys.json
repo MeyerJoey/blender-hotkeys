@@ -1,0 +1,779 @@
+[
+  [
+    "View",
+    "Orbit view",
+    "MMB drag | Numpad 2/4/6/8",
+    "Hold middle mouse and drag. Numpad keys orbit in steps.",
+    "rotate camera"
+  ],
+  [
+    "View",
+    "Pan view",
+    "Shift+MMB drag",
+    "",
+    "move camera"
+  ],
+  [
+    "View",
+    "Zoom view",
+    "Scroll | Ctrl+MMB drag",
+    "",
+    "dolly"
+  ],
+  [
+    "View",
+    "Frame selected",
+    "Numpad .",
+    "Zoom to the selection.",
+    "focus center"
+  ],
+  [
+    "View",
+    "Frame all",
+    "Home",
+    "",
+    "view all"
+  ],
+  [
+    "View",
+    "Camera view",
+    "Numpad 0",
+    "",
+    "scene camera"
+  ],
+  [
+    "View",
+    "Top view",
+    "Numpad 7",
+    "Ctrl+Numpad 7 = bottom view.",
+    "top"
+  ],
+  [
+    "View",
+    "Front view",
+    "Numpad 1",
+    "Ctrl+Numpad 1 = back view.",
+    "front"
+  ],
+  [
+    "View",
+    "Right view",
+    "Numpad 3",
+    "Ctrl+Numpad 3 = left view.",
+    "side right"
+  ],
+  [
+    "View",
+    "Perspective / orthographic",
+    "Numpad 5",
+    "",
+    "ortho persp projection"
+  ],
+  [
+    "View",
+    "Local view (isolate)",
+    "Numpad /",
+    "Show only selected objects. Press again to exit.",
+    "isolate solo focus"
+  ],
+  [
+    "View",
+    "Fly / walk navigation",
+    "Shift+F",
+    "WASD to move, mouse to look.",
+    "fly walk"
+  ],
+  [
+    "View",
+    "Toggle maximize area",
+    "Ctrl+Space",
+    "",
+    "fullscreen maximize"
+  ],
+  [
+    "View",
+    "Toggle sidebar (N panel)",
+    "N",
+    "Transform values, item and tool settings.",
+    "sidebar properties"
+  ],
+  [
+    "View",
+    "Toggle toolbar",
+    "T",
+    "",
+    "tools"
+  ],
+  [
+    "View",
+    "Search menus / operators",
+    "F3",
+    "Find any command by name.",
+    "search find operator"
+  ],
+  [
+    "View",
+    "Toggle wireframe",
+    "Shift+Z",
+    "",
+    "wire"
+  ],
+  [
+    "View",
+    "Shading pie menu",
+    "Z",
+    "Wireframe, solid, material, rendered.",
+    "shading shade"
+  ],
+  [
+    "View",
+    "Toggle X-ray",
+    "Alt+Z",
+    "",
+    "transparent see through"
+  ],
+  [
+    "View",
+    "Toggle overlays",
+    "Shift+Alt+Z",
+    "",
+    "grid guides"
+  ],
+  [
+    "View",
+    "Quad view",
+    "Ctrl+Alt+Q",
+    "",
+    "four views"
+  ],
+  [
+    "Select",
+    "Select all",
+    "A",
+    "",
+    "all"
+  ],
+  [
+    "Select",
+    "Deselect all",
+    "Alt+A | A A",
+    "A A = tap A twice quickly.",
+    "none clear"
+  ],
+  [
+    "Select",
+    "Invert selection",
+    "Ctrl+I",
+    "",
+    "flip"
+  ],
+  [
+    "Select",
+    "Box select",
+    "B",
+    "Drag a box. Esc cancels.",
+    "rectangle marquee"
+  ],
+  [
+    "Select",
+    "Circle select",
+    "C",
+    "Scroll to resize the brush.",
+    "brush paint"
+  ],
+  [
+    "Select",
+    "Lasso select",
+    "Ctrl+RMB drag",
+    "",
+    "freehand"
+  ],
+  [
+    "Select",
+    "Select linked under cursor",
+    "L",
+    "Edit mode. Picks connected geometry under the cursor.",
+    "connected island"
+  ],
+  [
+    "Select",
+    "Select all linked",
+    "Ctrl+L",
+    "Edit mode. Selects connected geometry.",
+    "connected island"
+  ],
+  [
+    "Select",
+    "Select more / less",
+    "Ctrl+Numpad + | Ctrl+Numpad -",
+    "",
+    "grow shrink expand"
+  ],
+  [
+    "Select",
+    "Select edge loop",
+    "Alt+RMB",
+    "Edit mode. Alt+Shift+RMB selects a ring.",
+    "loop ring"
+  ],
+  [
+    "Select",
+    "Select similar",
+    "Shift+G",
+    "Match type, material, etc.",
+    "similar"
+  ],
+  [
+    "Select",
+    "Select mode vertex / edge / face",
+    "1 | 2 | 3",
+    "Edit mode.",
+    "vertex edge face"
+  ],
+  [
+    "Select",
+    "Hide selected",
+    "H",
+    "",
+    "hide"
+  ],
+  [
+    "Select",
+    "Unhide all",
+    "Alt+H",
+    "",
+    "show reveal"
+  ],
+  [
+    "Select",
+    "Hide unselected",
+    "Shift+H",
+    "",
+    "isolate hide"
+  ],
+  [
+    "Transform",
+    "Move (grab)",
+    "G",
+    "Then X / Y / Z to constrain, Shift+X/Y/Z to exclude an axis. Type numbers for exact values.",
+    "grab translate"
+  ],
+  [
+    "Transform",
+    "Rotate",
+    "R",
+    "Press R twice for trackball rotation.",
+    "turn"
+  ],
+  [
+    "Transform",
+    "Scale",
+    "S",
+    "",
+    "resize"
+  ],
+  [
+    "Transform",
+    "Fine precision (during transform)",
+    "Shift (hold)",
+    "Slows movement for exact adjustments.",
+    "precision slow"
+  ],
+  [
+    "Transform",
+    "Snap (during transform)",
+    "Ctrl (hold)",
+    "",
+    "snapping"
+  ],
+  [
+    "Transform",
+    "Cancel transform",
+    "Esc | RMB",
+    "",
+    "abort"
+  ],
+  [
+    "Transform",
+    "Snap pie menu",
+    "Shift+S",
+    "Snap cursor or selection to grid, etc.",
+    "snapping cursor"
+  ],
+  [
+    "Transform",
+    "Pivot point pie menu",
+    ".",
+    "Median, individual origins, 3D cursor, etc.",
+    "origin center pivot"
+  ],
+  [
+    "Transform",
+    "Transform orientation pie",
+    ",",
+    "Global, local, normal, etc.",
+    "orientation axis space"
+  ],
+  [
+    "Transform",
+    "Proportional editing",
+    "O",
+    "Soft selection falloff.",
+    "soft falloff"
+  ],
+  [
+    "Transform",
+    "Apply transforms",
+    "Ctrl+A",
+    "Bakes location, rotation, scale into the data.",
+    "apply freeze"
+  ],
+  [
+    "Transform",
+    "Reset location",
+    "Alt+G",
+    "",
+    "clear origin"
+  ],
+  [
+    "Transform",
+    "Reset rotation",
+    "Alt+R",
+    "",
+    "clear"
+  ],
+  [
+    "Transform",
+    "Reset scale",
+    "Alt+S",
+    "",
+    "clear"
+  ],
+  [
+    "Transform",
+    "Duplicate",
+    "Shift+D",
+    "Move the copy, then click. RMB cancels the move but keeps the copy.",
+    "copy clone"
+  ],
+  [
+    "Transform",
+    "Duplicate linked",
+    "Alt+D",
+    "Shares mesh data with the original.",
+    "instance clone"
+  ],
+  [
+    "Transform",
+    "Delete",
+    "X | Delete",
+    "X opens a menu. Delete removes immediately.",
+    "remove erase"
+  ],
+  [
+    "Transform",
+    "Move to collection",
+    "M",
+    "",
+    "collection organize"
+  ],
+  [
+    "Transform",
+    "Rename",
+    "F2",
+    "",
+    "name"
+  ],
+  [
+    "Transform",
+    "Repeat last",
+    "Shift+R",
+    "",
+    "again redo"
+  ],
+  [
+    "Transform",
+    "Join objects",
+    "Ctrl+J",
+    "",
+    "merge combine"
+  ],
+  [
+    "Transform",
+    "Separate",
+    "P",
+    "Edit mode. By selection, material or loose parts.",
+    "split"
+  ],
+  [
+    "Transform",
+    "Parent",
+    "Ctrl+P",
+    "Select the child, then the parent.",
+    "link"
+  ],
+  [
+    "Transform",
+    "Clear parent",
+    "Alt+P",
+    "",
+    "unparent"
+  ],
+  [
+    "Transform",
+    "Place 3D cursor",
+    "Shift+RMB",
+    "",
+    "cursor"
+  ],
+  [
+    "Mode",
+    "Toggle edit mode",
+    "Tab",
+    "",
+    "edit object"
+  ],
+  [
+    "Mode",
+    "Mode pie menu",
+    "Ctrl+Tab",
+    "Object, edit, sculpt, pose, etc.",
+    "mode switch"
+  ],
+  [
+    "Mode",
+    "Set subdivision level",
+    "Ctrl+0 … Ctrl+5",
+    "Object mode. Quick subdivision surface level.",
+    "subsurf subdivision"
+  ],
+  [
+    "Mesh",
+    "Extrude region",
+    "E",
+    "Move after pressing. RMB cancels the move but keeps the extrusion.",
+    "extrude pull"
+  ],
+  [
+    "Mesh",
+    "Extrude individual faces",
+    "Alt+E",
+    "",
+    "extrude"
+  ],
+  [
+    "Mesh",
+    "Inset faces",
+    "I",
+    "",
+    "inset"
+  ],
+  [
+    "Mesh",
+    "Bevel",
+    "Ctrl+B",
+    "Scroll for segments, type for amount.",
+    "bevel round"
+  ],
+  [
+    "Mesh",
+    "Loop cut",
+    "Ctrl+R",
+    "Hover an edge and scroll for cut count.",
+    "loopcut subdivide"
+  ],
+  [
+    "Mesh",
+    "Knife",
+    "K",
+    "Click points, Enter confirms.",
+    "cut"
+  ],
+  [
+    "Mesh",
+    "Edge slide",
+    "G G",
+    "Press G twice on selected edges.",
+    "slide"
+  ],
+  [
+    "Mesh",
+    "Create face",
+    "F",
+    "Fills selected vertices or edges.",
+    "fill make face"
+  ],
+  [
+    "Mesh",
+    "Merge menu",
+    "Alt+M",
+    "At center, collapse, by distance.",
+    "merge weld"
+  ],
+  [
+    "Mesh",
+    "Rip",
+    "V",
+    "",
+    "rip tear"
+  ],
+  [
+    "Mesh",
+    "Split",
+    "Y",
+    "",
+    "split"
+  ],
+  [
+    "Mesh",
+    "Edge menu (seams, sharp, bridge)",
+    "Ctrl+E",
+    "Mark seam, mark sharp, bridge edge loops.",
+    "seam sharp bridge"
+  ],
+  [
+    "Mesh",
+    "Face menu (triangulate, poke)",
+    "Ctrl+F",
+    "",
+    "face triangulate poke"
+  ],
+  [
+    "Mesh",
+    "Recalculate normals outside",
+    "Shift+N",
+    "",
+    "normal flip"
+  ],
+  [
+    "Mesh",
+    "Undo",
+    "Ctrl+Z",
+    "",
+    "back"
+  ],
+  [
+    "Mesh",
+    "Redo",
+    "Ctrl+Shift+Z",
+    "",
+    "forward"
+  ],
+  [
+    "Mesh",
+    "Undo history",
+    "Ctrl+Alt+Z",
+    "",
+    "history"
+  ],
+  [
+    "UV",
+    "Unwrap menu",
+    "U",
+    "Smart UV project, unwrap, cube projection, etc.",
+    "uv project"
+  ],
+  [
+    "UV",
+    "Pin / unpin UVs",
+    "P | Alt+P",
+    "In the UV editor.",
+    "pin"
+  ],
+  [
+    "Animation",
+    "Insert keyframe",
+    "I",
+    "Hover a property and press I to key just that value.",
+    "key keyframe"
+  ],
+  [
+    "Animation",
+    "Delete keyframe",
+    "Alt+I",
+    "",
+    "remove key"
+  ],
+  [
+    "Animation",
+    "Play / pause",
+    "Space",
+    "",
+    "play"
+  ],
+  [
+    "Animation",
+    "Next / previous frame",
+    "Right | Left",
+    "",
+    "step frame"
+  ],
+  [
+    "Animation",
+    "Jump to start / end",
+    "Shift+Left | Shift+Right",
+    "",
+    "start end"
+  ],
+  [
+    "Animation",
+    "Jump to next / previous keyframe",
+    "Up | Down",
+    "",
+    "next key"
+  ],
+  [
+    "Animation",
+    "Set interpolation",
+    "T",
+    "Dope Sheet and Graph Editor.",
+    "bezier linear constant"
+  ],
+  [
+    "Animation",
+    "Keyframe handle type",
+    "V",
+    "Graph Editor.",
+    "handle auto"
+  ],
+  [
+    "Animation",
+    "Copy / paste keyframes",
+    "Ctrl+C | Ctrl+V",
+    "Dope Sheet and Graph Editor.",
+    "copy paste"
+  ],
+  [
+    "Animation",
+    "Dope Sheet",
+    "Shift+F12",
+    "",
+    "timeline dopesheet"
+  ],
+  [
+    "Animation",
+    "Graph Editor",
+    "Shift+F6",
+    "",
+    "curves"
+  ],
+  [
+    "Rigging",
+    "Parent with automatic weights",
+    "Ctrl+P",
+    "Select mesh, then armature, then Ctrl+P.",
+    "bone weights"
+  ],
+  [
+    "Rigging",
+    "Pose mode",
+    "Ctrl+Tab",
+    "Mode pie menu, choose Pose.",
+    "pose armature"
+  ],
+  [
+    "Sculpt",
+    "Brush radius",
+    "F",
+    "Hold and drag.",
+    "size"
+  ],
+  [
+    "Sculpt",
+    "Brush strength",
+    "Shift+F",
+    "Hold and drag.",
+    "strength"
+  ],
+  [
+    "Sculpt",
+    "Smooth (while sculpting)",
+    "Shift (hold)",
+    "",
+    "smooth"
+  ],
+  [
+    "File",
+    "New file",
+    "Ctrl+N",
+    "",
+    "new"
+  ],
+  [
+    "File",
+    "Open",
+    "Ctrl+O",
+    "",
+    "open"
+  ],
+  [
+    "File",
+    "Save",
+    "Ctrl+S",
+    "",
+    "save"
+  ],
+  [
+    "File",
+    "Save as",
+    "Ctrl+Shift+S",
+    "",
+    "save as"
+  ],
+  [
+    "File",
+    "Render image",
+    "F12",
+    "",
+    "render"
+  ],
+  [
+    "File",
+    "Render animation",
+    "Ctrl+F12",
+    "",
+    "render animation"
+  ],
+  [
+    "File",
+    "Show rendered image",
+    "F11",
+    "",
+    "render view image viewer"
+  ],
+  [
+    "File",
+    "Add menu",
+    "Shift+A",
+    "Meshes, lights, cameras, armatures, etc.",
+    "add new create"
+  ],
+  [
+    "File",
+    "Quick favorites",
+    "Q",
+    "Pie menu of your favorite tools.",
+    "favorites"
+  ],
+  [
+    "File",
+    "Toggle fullscreen",
+    "Ctrl+Alt+Space",
+    "",
+    "full screen"
+  ],
+  [
+    "File",
+    "Cancel / close menu",
+    "Esc",
+    "",
+    "close"
+  ],
+  [
+    "File",
+    "Quit Blender",
+    "Ctrl+Q",
+    "",
+    "exit"
+  ]
+]
